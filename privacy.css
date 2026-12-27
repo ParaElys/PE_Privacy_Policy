@@ -178,13 +178,13 @@ dialog input {display:block;margin-top:14px;padding:12px;width:100%;background:v
   .brand {font-size:16px;gap:9px}
   .brand img {width:36px;height:36px}
   .cards {grid-template-columns:1fr}
-  .project {display:grid;grid-template-columns:66px 1fr auto;align-items:center;gap:14px}
+  .project {display:grid;grid-template-columns:66px 1fr auto;align-items:center;column-gap:14px;row-gap:3px}
   .app-head {display:contents}
-  .app-head .platform {display:none}
-  .app-head .app-icon {width:60px}
-  .card-text {margin:0}
+  .app-head .platform {grid-area:1/2;text-align:left;align-self:end}
+  .app-head .app-icon {grid-area:1/1/3/2;width:60px}
+  .card-text {grid-area:2/2;align-self:start;margin:0}
   .card-text p {margin-top:4px}
-  .read {margin:0;border:none;padding:0}
+  .read {grid-area:1/3/3/4;margin:0;border:none;padding:0}
   .search input {font-size:16px}
 }
 @media(max-width:640px){
@@ -197,7 +197,7 @@ dialog input {display:block;margin-top:14px;padding:12px;width:100%;background:v
   .eyebrow {font-size:10px;letter-spacing:.09em;gap:6px;max-width:75%}
   .section-heading {flex-wrap:wrap;gap:15px;margin-bottom:14px}
   .search {width:100%;max-width:none}
-  .project {grid-template-columns:52px minmax(0,1fr) 20px;gap:14px;border-radius:16px;padding:17px 15px}
+  .project {grid-template-columns:52px minmax(0,1fr) 20px;border-radius:16px;padding:17px 15px}
   .app-head .app-icon {width:52px}
   .read span {display:none}
   .card-text h3 {font-size:20px}
@@ -223,7 +223,7 @@ dialog input {display:block;margin-top:14px;padding:12px;width:100%;background:v
   .wrap {width:calc(100% - 32px)}
   .shield {width:90px;top:9px;right:0}
   .eyebrow {font-size:9px;letter-spacing:.07em}
-  .project {gap:11px}
+  .project {column-gap:11px}
   .section-heading h2 {font-size:22px}
 }
 @media(max-width:365px){

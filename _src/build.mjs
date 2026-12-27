@@ -18,7 +18,7 @@ const email = 'paraelys.info@gmail.com';
 const mail = `<a href="mailto:${email}">${email}</a>`;
 const projects = [
   {key:'media', name:'Media', art:'media', date:'2026-11-15', systems:'Android', headings:[0,2,5,7,9,11]},
-  {key:'jump-of-records', name:'Jump of Records', art:'jump', date:'2026-12-02', systems:'Android', id:'com.paraelys.jumpofrecords', headings:[0,2,5,8,11,14,17]},
+  {key:'jump-of-records', name:'Jump of Records', art:'jump', date:'2026-12-02', systems:'Android · Windows', policySystems:'Android', id:'com.paraelys.jumpofrecords', headings:[0,2,5,8,11,14,17]},
   {key:'elderdoom', name:'Elderdoom', art:'elder', date:'2026-12-21', systems:'Android · Windows', id:'com.paraelys.elderdoom', headings:[0,2,4,6,10,13,15]}
 ];
 const file = p => p ? p.key+'-privacy.html' : '';
@@ -102,7 +102,7 @@ function build(lang, p) {
     </div>
     <header class="document-head ${p.art}">
       ${logo(p)}
-      <div><p class="platform">${p.systems}</p><h1>${p.name}</h1>
+      <div><p class="platform">${p.policySystems ?? p.systems}</p><h1>${p.name}</h1>
         <p class="subtitle">${u.policy}</p>
         <p class="updated">${u.updated} · ${date(p)}</p></div>
     </header>
