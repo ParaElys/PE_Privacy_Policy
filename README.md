@@ -1,34 +1,19 @@
 # PE — Privacy Policy
 
-Public privacy-policy directory for ParaElys software and websites.
+[Public directory](https://paraelys.github.io/PE_Privacy_Policy/) of privacy policies for ParaElys apps and games.
 
-**Live site:** https://paraelys.github.io/pe-privacy-policy/
+| Product | Public policy |
+| --- | --- |
+| Media | https://paraelys.github.io/PE_Privacy_Policy/media-privacy.html |
+| Jump of Records | https://paraelys.github.io/PE_Privacy_Policy/jump-of-records-privacy.html |
+| Elderdoom | https://paraelys.github.io/PE_Privacy_Policy/elderdoom-privacy.html |
 
-## Available policies
+Keep the public filenames stable. The older player-privacy.html link redirects to the Media policy.
 
-- **Media — ParaElys (Android):** https://paraelys.github.io/pe-privacy-policy/media-privacy.html
-- **Jump of Records (Android):** https://paraelys.github.io/pe-privacy-policy/jump-of-records-privacy.html
-- **Elderdoom by ParaElys (Android and Windows):** https://paraelys.github.io/pe-privacy-policy/elderdoom-privacy.html
-- `player-privacy.html` is retained as a compatibility redirect for an older Media policy URL.
+## Editing policies
 
-Each future app, game or website should have its **own accurate privacy policy page** describing that product's data access, collection, sharing, retention, security and deletion. The homepage is a directory, not a substitute for product-specific disclosure.
+English is the default. A flag and a language code link to the same document in English, Ukrainian, Russian, German, French, Spanish, Italian, Brazilian Portuguese, Polish, Simplified Chinese, Japanese or Korean. Each page contains the full text even when JavaScript is disabled. Choosing a language explicitly saves only the language code in local storage.
 
-## Structure
+Edit the matching paragraphs in all twelve files in `_src/i18n/`. Retain link placeholders and technical identifiers. The project definitions in `_src/build.mjs` specify dates and the positions of section headings. When a policy changes, check the text against the product release, update the date and check any store declarations and in-app links.
 
-- `index.html` — directory named **PE — Privacy Policy**
-- `media-privacy.html` — bilingual Russian/English policy for Media 1.0.0
-- `jump-of-records-privacy.html` — English/Ukrainian/Russian policy for the offline Android Jump of Records 1.0.0 (build 6)
-- `elderdoom-privacy.html` — English, Ukrainian and Russian for Elderdoom 0.0.0 (Android 21 and Windows)
-- `player-privacy.html` — Media policy redirect
-- `privacy.css` — responsive styling without third-party scripts
-- `favicon.svg` — PE website mark
-- `sitemap.xml`, `robots.txt` — search metadata
-
-The Android source code remains separate and private in `ParaElys/Media`. Its current app ID is `com.paraelys.media`. Before publishing a new app build, update the **in-app privacy link** to point to this public Media policy, and increment `versionCode` for any Play update.
-
-**Important:** Keep `media-privacy.html` at this address while it is referenced in Google Play or the app. Do not rename or delete this repository without migrating all external links.
-
-The Jump of Records policy reflects the offline build: local progress and motion input, no Internet permission, accounts, advertising, analytics or connected Google Play Games. Support email, store purchases and GitHub Pages hosting are described separately. Review this policy and the Play Data safety declaration before distributing a version with online services or different data handling. Keep the game's privacy text and any in-app policy link consistent with this page.
-
-© 2026 ParaElys.
-
+Run `node _src/build.mjs` with Node.js 20 or later and commit both the source and the generated static pages. No packages, external fonts, translation APIs or analytics are needed. GitHub Pages serves the published HTML directly.
