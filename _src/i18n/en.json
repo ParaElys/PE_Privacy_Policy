@@ -28,7 +28,8 @@
     "search": "Search by name",
     "empty": "No matching policies",
     "clear": "Clear search",
-    "fallback": "Select and copy this link"
+    "fallback": "Select and copy this link",
+    "domiternion": "Single-player action RPG"
   },
   "media": [
     "Developer and app",
@@ -97,5 +98,18 @@
     "Developer and contact",
     "ParaElys develops NOCTHAL. For privacy questions, write to {email}.",
     "Android · {id}"
+  ],
+  "domiternion": [
+    "Offline play",
+    "Domiternion runs offline without an account. The game does not collect personal data for ParaElys or share it with third parties. There is no advertising, analytics service, tracking identifier or automatic crash reporting in the game.",
+    "ParaElys · Android · {id} · Windows",
+    "Local storage",
+    "Game progress, preferences, achievements, statistics and rotating recovery files stay on your device. The game uses them to restore your progress and settings. Local saves are not encrypted. Keep access to the device and exported files private.",
+    "Exports and support",
+    "You can choose where to save a JSON backup or a text report with details such as game version, operating system, display settings, run information and issue type. Creating a report does not send it. Choosing a cloud folder lets that provider handle the file under its own policy. Operating systems and stores manage their own data independently. If you email support, ParaElys receives the address, message and attachments you send, uses them to handle the request and retains them only as needed for that purpose or as required by law. Exclude private information. You can request deletion at {email}.",
+    "Deleting local data",
+    "Progress stays until replaced or deleted. Reset progress in the game to erase the active profile progress and internal backups. Clearing app storage on Android or removing the game’s user data folder on Windows also clears local preferences. Delete exported files, reports and external backups separately. ParaElys cannot retrieve or erase saves on your device remotely.",
+    "Website and changes",
+    "Opening this policy in your browser is separate from playing. GitHub Pages may log connection details such as your IP address for security as described in {github}GitHub Privacy Statement{/github}. This page contains no advertising or analytics scripts. We will update this page and the date above if our data practices change."
   ]
 }

@@ -28,7 +28,8 @@
     "search": "Szukaj według nazwy",
     "empty": "Nie znaleziono pasujących polityk",
     "clear": "Wyczyść wyszukiwanie",
-    "fallback": "Zaznacz i skopiuj ten link"
+    "fallback": "Zaznacz i skopiuj ten link",
+    "domiternion": "Gra RPG akcji dla jednego gracza"
   },
   "media": [
     "Twórca i aplikacja",
@@ -97,5 +98,18 @@
     "Twórca i kontakt",
     "Twórcą gry NOCTHAL jest ParaElys. Pytania o prywatność kieruj na adres {email}.",
     "Android · {id}"
+  ],
+  "domiternion": [
+    "Gra offline",
+    "Domiternion działa offline bez konta. Gra nie zbiera danych osobowych dla ParaElys ani nie przekazuje ich innym podmiotom. Nie zawiera reklam, usług analitycznych, identyfikatorów śledzących ani funkcji automatycznego wysyłania raportów o awariach.",
+    "ParaElys · Android · {id} · Windows",
+    "Dane na urządzeniu",
+    "Postępy, ustawienia, osiągnięcia, statystyki i cyklicznie zastępowane kopie zapasowe pozostają na urządzeniu i służą do przywracania gry. Lokalne zapisy nie są szyfrowane. Chroń dostęp do urządzenia i wyeksportowanych plików.",
+    "Eksport i pomoc",
+    "Wybierasz, gdzie zapisać kopię w formacie JSON lub raport tekstowy zawierający wersję gry, system operacyjny, ustawienia ekranu, dane rozgrywki i rodzaj problemu. Utworzenie raportu nie powoduje jego wysłania. Jeśli wybierzesz folder w chmurze, dostawca przetworzy plik według własnych zasad. Systemy operacyjne i sklepy niezależnie zarządzają swoimi danymi. Gdy piszesz do pomocy technicznej, ParaElys otrzymuje Twój adres e-mail, wiadomość i załączniki w celu obsługi zgłoszenia. Przechowuje je tylko tak długo, jak to konieczne do tego celu lub wymagane przez prawo. Nie dołączaj prywatnych informacji. Prośby o usunięcie danych kieruj na {email}.",
+    "Usuwanie danych lokalnych",
+    "Postępy pozostają zapisane do czasu zastąpienia lub usunięcia. Wyzerowanie postępów w grze usuwa postępy aktywnego profilu i wewnętrzne kopie zapasowe. Aby usunąć także ustawienia, wyczyść dane aplikacji na Androidzie lub usuń folder danych użytkownika gry w systemie Windows. Eksporty, raporty i zewnętrzne kopie zapasowe usuń oddzielnie. ParaElys nie może zdalnie pobierać ani kasować zapisów z Twojego urządzenia.",
+    "Strona internetowa i zmiany",
+    "Otwarcie tej polityki w przeglądarce jest niezależne od rozgrywki. Ze względów bezpieczeństwa GitHub Pages może rejestrować dane połączenia, takie jak adres IP, zgodnie z {github}oświadczeniem o ochronie prywatności GitHub{/github}. Ta strona nie zawiera skryptów reklamowych ani analitycznych. Jeśli zmienimy sposób przetwarzania danych, zaktualizujemy tę stronę i datę podaną powyżej."
   ]
 }

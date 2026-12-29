@@ -28,7 +28,8 @@
     "search": "Cerca per nome",
     "empty": "Nessuna informativa trovata",
     "clear": "Cancella ricerca",
-    "fallback": "Seleziona e copia questo link"
+    "fallback": "Seleziona e copia questo link",
+    "domiternion": "Gioco di ruolo e azione per giocatore singolo"
   },
   "media": [
     "Sviluppatore e app",
@@ -97,5 +98,18 @@
     "Sviluppatore e contatti",
     "NOCTHAL è sviluppato da ParaElys. Per domande sulla privacy, scrivi a {email}.",
     "Android · {id}"
+  ],
+  "domiternion": [
+    "Gioco offline",
+    "Domiternion funziona offline senza account. Il gioco non raccoglie dati personali per ParaElys e non li condivide con terzi. Non contiene pubblicità, servizi di analisi o identificatori di tracciamento e non invia automaticamente segnalazioni di arresti anomali.",
+    "ParaElys · Android · {id} · Windows",
+    "Dati sul dispositivo",
+    "Progressi, impostazioni, obiettivi, statistiche e copie di sicurezza aggiornate a rotazione restano sul dispositivo per ripristinare la partita e le preferenze. I salvataggi locali non sono cifrati. Proteggi l’accesso al dispositivo e ai file esportati.",
+    "Esportazione e assistenza",
+    "Scegli dove salvare una copia in formato JSON o un rapporto testuale con versione del gioco, sistema operativo, impostazioni dello schermo, dati della partita e tipo di problema. La creazione del rapporto non ne comporta l’invio. Se scegli una cartella nel cloud, il fornitore tratta il file secondo le proprie regole. Sistemi operativi e negozi gestiscono i rispettivi dati autonomamente. Se scrivi all’assistenza, ParaElys riceve il tuo indirizzo e-mail, il messaggio e gli allegati per gestire la richiesta. Li conserva solo per il tempo necessario a tale scopo o previsto dalla legge. Evita di includere informazioni private. Puoi richiedere la cancellazione dei dati scrivendo a {email}.",
+    "Eliminazione dei dati locali",
+    "I progressi restano salvati finché non li sostituisci o elimini. Azzerarli nel gioco rimuove i progressi del profilo attivo e le copie interne. Per eliminare anche le impostazioni, cancella i dati dell’app su Android o la cartella dei dati utente del gioco su Windows. Elimina separatamente i file esportati, i rapporti e le copie esterne. ParaElys non può recuperare o cancellare a distanza i salvataggi sul dispositivo.",
+    "Sito e modifiche",
+    "La consultazione di questa informativa nel browser è indipendente dall’uso del gioco. GitHub Pages può registrare dati di connessione, come l’indirizzo IP, per motivi di sicurezza, come indicato nell’{github}informativa sulla privacy di GitHub{/github}. Questa pagina non contiene script pubblicitari o di analisi. Se le nostre modalità di trattamento dei dati cambieranno, aggiorneremo questa pagina e la data riportata sopra."
   ]
 }

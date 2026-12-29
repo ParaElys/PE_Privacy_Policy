@@ -20,7 +20,8 @@ const projects = [
   {key:'media', name:'Media', art:'media', date:'2026-11-15', systems:'Android', headings:[0,2,5,7,9,11]},
   {key:'jump-of-records', name:'Jump of Records', art:'jump', date:'2026-12-02', systems:'Android · Windows', policySystems:'Android', id:'com.paraelys.jumpofrecords', headings:[0,2,5,8,11,14,17]},
   {key:'elderdoom', name:'Elderdoom', art:'elder', date:'2026-12-21', systems:'Android · Windows', id:'com.paraelys.elderdoom', headings:[0,2,4,6,10,13,15]},
-  {key:'nocthal', name:'NOCTHAL', art:'nocthal', date:'2026-12-29', systems:'Android · Windows', id:'com.paraelys.nocthal', directory:true, headings:[0,2,5,7]}
+  {key:'nocthal', name:'NOCTHAL', art:'nocthal', date:'2026-12-29', systems:'Android · Windows', id:'com.paraelys.nocthal', directory:true, headings:[0,2,5,7]},
+  {key:'domiternion', name:'Domiternion', art:'domiternion', image:'domiternion.png', date:'2026-12-29', systems:'Android · Windows', id:'com.paraelys.domiternion', directory:true, headings:[0,3,5,7,9]}
 ];
 const file = p => p ? p.key+(p.directory ? '/' : '-privacy.html') : '';
 const labels = Object.fromEntries(codes.map(lang=>[lang,JSON.parse(readFileSync('_src/i18n/'+lang+'.json','utf8'))]));
@@ -64,7 +65,7 @@ function build(lang, p) {
       ${codes.map(l=>`<a rel="alternate" hreflang="${bcp(l)}" lang="${bcp(l)}" aria-label="${languages[l]}" data-lang="${l}" ${l===lang?'aria-current="true" ':''}href="${prefix}${dir(l)}${local||'./'}">${flag(l)} ${short(l)}</a>`).join('\n      ')}
     </nav>
   </details>`;
-  const logo = obj=>`<img class="app-icon" alt="" src="${prefix}${obj.art}.svg" width="64" height="64">`;
+  const logo = obj=>`<img class="app-icon" alt="" src="${prefix}${obj.image || obj.art+'.svg'}" width="64" height="64">`;
   function home(){
     return `<section class="hero">
       <div class="hero-copy">

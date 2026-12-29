@@ -28,7 +28,8 @@
     "search": "Buscar por nome",
     "empty": "Nenhuma política encontrada",
     "clear": "Limpar busca",
-    "fallback": "Selecione e copie este link"
+    "fallback": "Selecione e copie este link",
+    "domiternion": "RPG de ação para um jogador"
   },
   "media": [
     "Desenvolvedor e aplicativo",
@@ -97,5 +98,18 @@
     "Desenvolvimento e contato",
     "A ParaElys desenvolve NOCTHAL. Em caso de dúvidas sobre privacidade, escreva para {email}.",
     "Android · {id}"
+  ],
+  "domiternion": [
+    "Jogo offline",
+    "Domiternion funciona offline e não exige uma conta. O jogo não coleta dados pessoais para a ParaElys nem os compartilha com terceiros. Não há anúncios, serviços de análise, identificadores de rastreamento nem envio automático de relatórios de falhas.",
+    "ParaElys · Android · {id} · Windows",
+    "Dados no dispositivo",
+    "O progresso, as preferências, as conquistas, as estatísticas e os backups substituídos periodicamente ficam no dispositivo para restaurar o jogo e as configurações. Os arquivos salvos localmente não são criptografados. Proteja o acesso ao dispositivo e aos arquivos exportados.",
+    "Exportação e suporte",
+    "Você escolhe onde salvar um backup em JSON ou um relatório de texto com a versão do jogo, o sistema operacional, as configurações de tela, os dados da partida e o tipo de problema. Criar o relatório não o envia. Se você escolher uma pasta na nuvem, o provedor tratará o arquivo de acordo com a própria política. Os sistemas operacionais e as lojas gerenciam seus dados de forma independente. Se você enviar um e-mail ao suporte, a ParaElys receberá seu endereço de e-mail, a mensagem e os anexos para atender à solicitação. Esses dados só serão mantidos pelo tempo necessário para essa finalidade ou pelo prazo exigido por lei. Evite incluir informações privadas. Solicite a exclusão dos dados pelo e-mail {email}.",
+    "Exclusão de dados locais",
+    "O progresso fica salvo até ser substituído ou excluído. Redefinir o progresso no jogo apaga o progresso do perfil ativo e os backups internos. Para apagar também as configurações, limpe os dados do app no Android ou exclua a pasta de dados do usuário do jogo no Windows. Exclua separadamente os arquivos exportados, os relatórios e os backups externos. A ParaElys não pode recuperar nem apagar remotamente as partidas salvas no seu dispositivo.",
+    "Site e alterações",
+    "Abrir esta política no navegador é uma atividade independente do jogo. O GitHub Pages pode registrar dados de conexão, como seu endereço IP, por motivos de segurança, conforme a {github}Declaração de Privacidade do GitHub{/github}. Esta página não contém scripts de publicidade ou análise. Atualizaremos esta página e a data indicada acima se a forma como tratamos os dados mudar."
   ]
 }

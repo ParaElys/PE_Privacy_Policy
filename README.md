@@ -8,6 +8,7 @@
 | Jump of Records | https://paraelys.github.io/PE_Privacy_Policy/jump-of-records-privacy.html |
 | Elderdoom | https://paraelys.github.io/PE_Privacy_Policy/elderdoom-privacy.html |
 | NOCTHAL | https://paraelys.github.io/PE_Privacy_Policy/nocthal/ |
+| Domiternion | https://paraelys.github.io/PE_Privacy_Policy/domiternion/ |
 
 Keep the public filenames stable. The older player-privacy.html link redirects to the Media policy.
 

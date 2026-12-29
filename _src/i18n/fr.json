@@ -28,7 +28,8 @@
     "search": "Rechercher par nom",
     "empty": "Aucune politique trouvée",
     "clear": "Effacer la recherche",
-    "fallback": "Sélectionnez et copiez ce lien"
+    "fallback": "Sélectionnez et copiez ce lien",
+    "domiternion": "Jeu de rôle et d’action en solo"
   },
   "media": [
     "Développeur et application",
@@ -97,5 +98,18 @@
     "Développement et contact",
     "ParaElys développe NOCTHAL. Pour toute question sur la confidentialité, écrivez à {email}.",
     "Android · {id}"
+  ],
+  "domiternion": [
+    "Jeu hors ligne",
+    "Domiternion fonctionne hors ligne et sans compte. Le jeu ne collecte aucune donnée personnelle pour ParaElys et n’en communique pas à des tiers. Il ne contient ni publicité, ni service d’analyse, ni identifiant de suivi et n’envoie aucun rapport de plantage automatique.",
+    "ParaElys · Android · {id} · Windows",
+    "Données sur l’appareil",
+    "La progression, les réglages, les succès, les statistiques et les sauvegardes renouvelées régulièrement restent sur votre appareil pour permettre la restauration du jeu. Les sauvegardes locales ne sont pas chiffrées. Protégez l’accès à votre appareil et aux fichiers exportés.",
+    "Exportation et assistance",
+    "Vous choisissez où enregistrer une copie au format JSON ou un rapport texte indiquant la version du jeu, le système, les réglages d’affichage, les données de la partie et le type de problème. Créer le rapport ne l’envoie pas. Si vous choisissez un dossier en ligne, le prestataire traite le fichier selon sa propre politique. Les systèmes d’exploitation et les boutiques gèrent leurs données de façon indépendante. Si vous écrivez à l’assistance, ParaElys reçoit votre adresse e-mail, votre message et les pièces jointes pour traiter votre demande. Ces données sont conservées uniquement le temps nécessaire à son traitement ou pendant la durée imposée par la loi. N’incluez pas d’informations privées. Pour demander leur suppression, écrivez à {email}.",
+    "Suppression des données locales",
+    "Votre progression reste enregistrée jusqu’à son remplacement ou sa suppression. La réinitialiser dans le jeu efface la progression du profil actif et les sauvegardes internes. Pour supprimer aussi les réglages, effacez les données de l’application sur Android ou le dossier des données utilisateur du jeu sous Windows. Supprimez séparément les fichiers exportés, les rapports et les copies externes. ParaElys ne peut ni récupérer ni effacer à distance les sauvegardes de votre appareil.",
+    "Site web et modifications",
+    "La consultation de cette politique dans votre navigateur est indépendante de l’utilisation du jeu. GitHub Pages peut enregistrer des données de connexion comme votre adresse IP à des fins de sécurité, comme l’indique la {github}Déclaration de confidentialité de GitHub{/github}. Cette page ne contient aucun script publicitaire ou d’analyse. Si nos pratiques en matière de traitement des données changent, nous mettrons à jour cette page et la date indiquée en haut."
   ]
 }

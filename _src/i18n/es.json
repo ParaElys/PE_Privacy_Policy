@@ -28,7 +28,8 @@
     "search": "Buscar por nombre",
     "empty": "No se encontraron políticas",
     "clear": "Borrar búsqueda",
-    "fallback": "Selecciona y copia este enlace"
+    "fallback": "Selecciona y copia este enlace",
+    "domiternion": "Juego de rol y acción para un jugador"
   },
   "media": [
     "Desarrollador y aplicación",
@@ -97,5 +98,18 @@
     "Desarrollo y contacto",
     "ParaElys desarrolla NOCTHAL. Si tienes dudas sobre la privacidad, escribe a {email}.",
     "Android · {id}"
+  ],
+  "domiternion": [
+    "Juego sin conexión",
+    "Domiternion funciona sin conexión y sin cuenta. El juego no recopila datos personales para ParaElys ni los comparte con terceros. No incluye publicidad, servicios de análisis, identificadores de seguimiento ni envío automático de informes de fallos.",
+    "ParaElys · Android · {id} · Windows",
+    "Datos en el dispositivo",
+    "El progreso, los ajustes, los logros, las estadísticas y las copias de seguridad que se renuevan periódicamente permanecen en tu dispositivo para restaurar la partida y las preferencias. Los archivos de guardado locales no están cifrados. Protege el acceso al dispositivo y a los archivos exportados.",
+    "Exportación y asistencia",
+    "Tú eliges dónde guardar una copia en formato JSON o un informe de texto con la versión del juego, el sistema operativo, los ajustes de pantalla, los datos de la partida y el tipo de problema. Crear el informe no lo envía. Si eliges una carpeta en la nube, el proveedor tratará el archivo según su propia política. Los sistemas operativos y las tiendas gestionan sus datos de forma independiente. Si escribes al servicio de asistencia, ParaElys recibe tu dirección de correo, mensaje y archivos adjuntos para atender tu solicitud. Solo los conserva el tiempo necesario para ese fin o el que exija la ley. Evita incluir información privada. Para solicitar la eliminación de esos datos, escribe a {email}.",
+    "Eliminación de datos locales",
+    "El progreso se conserva hasta que lo sustituyas o elimines. Restablecerlo en el juego borra el progreso del perfil activo y las copias internas. Para borrar también los ajustes, elimina los datos de la aplicación en Android o la carpeta de datos de usuario del juego en Windows. Borra por separado los archivos exportados, los informes y las copias externas. ParaElys no puede recuperar ni borrar a distancia tus partidas guardadas en el dispositivo.",
+    "Sitio web y cambios",
+    "Abrir esta política en el navegador es una actividad independiente del juego. GitHub Pages puede registrar datos de conexión como tu dirección IP por motivos de seguridad, tal como se describe en la {github}Declaración de privacidad de GitHub{/github}. Esta página no contiene scripts de publicidad ni de análisis. Si cambia la forma en que tratamos los datos, actualizaremos esta página y la fecha indicada al principio."
   ]
 }
