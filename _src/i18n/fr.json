@@ -11,6 +11,7 @@
     "media": "Lecteur audio et vidéo hors ligne",
     "jump": "Jeu d’arcade à commande par inclinaison",
     "elder": "Jeu de défense de tours en solo",
+    "nocthal": "Défense de tour dans un univers de dark fantasy",
     "read": "Lire la politique",
     "updated": "Dernière mise à jour",
     "toc": "Sur cette page",
@@ -84,5 +85,17 @@
     "Les liens de contact ouvrent une application de messagerie externe. Rien n’est envoyé automatiquement. Si vous nous écrivez, nous recevons votre adresse e-mail, votre message et les éventuelles pièces jointes par le service de messagerie de Google. Nous les utilisons pour vous aider et ne les conservons que le temps nécessaire pour résoudre votre problème, assurer le suivi et respecter les obligations applicables. Veuillez omettre les mots de passe et les données de paiement. Pour demander l’accès à des données, leur rectification ou leur suppression, ou pour signaler l’envoi par erreur d’informations sur un enfant, écrivez à {email}. L’effacement des données du jeu ne supprime ni la correspondance ni les données conservées par la boutique.",
     "Site web et modifications",
     "La consultation de cette politique dans votre navigateur est indépendante de l’utilisation du jeu. GitHub Pages peut enregistrer des données de connexion comme votre adresse IP à des fins de sécurité, comme l’indique la {github}Déclaration de confidentialité de GitHub{/github}. Cette page ne contient aucun script publicitaire ou d’analyse. Si nos pratiques en matière de traitement des données changent, nous mettrons à jour cette page et la date indiquée en haut."
+  ],
+  "nocthal": [
+    "Jeu hors ligne",
+    "NOCTHAL fonctionne sans compte. Le jeu ne transmet aucune donnée au développeur ni à des tiers. Il ne contient ni publicité, ni analyse d’usage, ni suivi.",
+    "Sur cet appareil",
+    "Progression, choix, statistiques, favoris, réglages et sauvegardes restent sur l’appareil. Les journaux d’erreurs locaux sont renouvelés automatiquement.",
+    "Les fichiers locaux permettent de reprendre une partie, de restaurer la progression et de diagnostiquer les erreurs.",
+    "Conservation et suppression",
+    "Les fichiers restent stockés jusqu’à leur suppression. Sur Android, effacez les données de NOCTHAL dans les réglages. Sur PC, quittez le jeu et supprimez le dossier des sauvegardes. Toute progression sera perdue.",
+    "Développement et contact",
+    "ParaElys développe NOCTHAL. Pour toute question sur la confidentialité, écrivez à {email}.",
+    "Android · {id}"
   ]
 }

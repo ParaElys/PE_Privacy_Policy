@@ -11,6 +11,7 @@
     "media": "Odtwarzacz muzyki i filmów offline",
     "jump": "Gra zręcznościowa ze sterowaniem przechyłem",
     "elder": "Gra typu tower defense dla jednej osoby",
+    "nocthal": "Obrona wieży w świecie mrocznego fantasy",
     "read": "Przeczytaj politykę",
     "updated": "Ostatnia aktualizacja",
     "toc": "Na tej stronie",
@@ -84,5 +85,17 @@
     "Linki kontaktowe otwierają zewnętrzną aplikację pocztową. Nic nie jest wysyłane automatycznie. Jeśli napiszesz do nas, otrzymamy Twój adres e-mail, wiadomość i ewentualne załączniki za pośrednictwem usługi pocztowej Google. Używamy ich, by udzielić Ci pomocy. Przechowujemy je tylko tak długo, jak wymaga tego rozwiązanie sprawy, obsługa związanych z nią dalszych pytań i wypełnienie naszych obowiązków. Nie przesyłaj haseł ani danych płatniczych. Aby poprosić o dostęp do danych, ich sprostowanie lub usunięcie albo zgłosić omyłkowe przesłanie danych dziecka, napisz na adres {email}. Wyczyszczenie danych gry nie usuwa korespondencji ani danych przechowywanych przez sklepy.",
     "Strona internetowa i zmiany",
     "Otwarcie tej polityki w przeglądarce jest niezależne od rozgrywki. Ze względów bezpieczeństwa GitHub Pages może rejestrować dane połączenia, takie jak adres IP, zgodnie z {github}oświadczeniem o ochronie prywatności GitHub{/github}. Ta strona nie zawiera skryptów reklamowych ani analitycznych. Jeśli zmienimy sposób przetwarzania danych, zaktualizujemy tę stronę i datę podaną powyżej."
+  ],
+  "nocthal": [
+    "Gra offline",
+    "NOCTHAL nie wymaga konta. Gra nie wysyła danych do twórcy ani osób trzecich. Nie zawiera reklam, analityki ani funkcji śledzenia.",
+    "Na urządzeniu",
+    "Postępy, decyzje, statystyki, ulubione, ustawienia i kopie są na urządzeniu. Lokalne dzienniki błędów są automatycznie zastępowane.",
+    "Lokalne pliki służą do wznawiania gry, przywracania postępów i ustalania przyczyn błędów.",
+    "Przechowywanie i usuwanie",
+    "Pliki pozostają do chwili usunięcia. Na Androidzie wyczyść dane NOCTHAL w ustawieniach urządzenia. Na PC zamknij grę i usuń folder zapisów. Utracisz wszystkie postępy.",
+    "Twórca i kontakt",
+    "Twórcą gry NOCTHAL jest ParaElys. Pytania o prywatność kieruj na adres {email}.",
+    "Android · {id}"
   ]
 }

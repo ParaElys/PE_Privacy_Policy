@@ -11,6 +11,7 @@
     "media": "Offline-Player für Musik und Videos",
     "jump": "Arcade-Spiel mit Neigungssteuerung",
     "elder": "Tower-Defense-Spiel für eine Person",
+    "nocthal": "Tower Defense in einer düsteren Fantasywelt",
     "read": "Erklärung lesen",
     "updated": "Zuletzt aktualisiert",
     "toc": "Auf dieser Seite",
@@ -84,5 +85,17 @@
     "Kontaktlinks öffnen eine externe E-Mail-App. Es wird nichts automatisch gesendet. Wenn du uns schreibst, erhalten wir über den E-Mail-Dienst von Google deine E-Mail-Adresse, deine Nachricht und etwaige Anhänge. Wir nutzen sie für den Support und bewahren sie nur so lange auf, wie es zur Bearbeitung deiner Anfrage und damit verbundener Rückfragen sowie zur Erfüllung geltender Pflichten nötig ist. Bitte sende keine Passwörter oder Zahlungsdaten. Für Auskunft, Berichtigung oder Löschung sowie bei versehentlicher Übermittlung von Daten eines Kindes schreib uns an {email}. Das Löschen der Spieldaten entfernt weder den Schriftverkehr noch die Aufzeichnungen der Shops.",
     "Website und Änderungen",
     "Der Aufruf dieser Erklärung im Browser erfolgt unabhängig vom Spielen. GitHub Pages kann zu Sicherheitszwecken Verbindungsdaten wie deine IP-Adresse protokollieren, wie in der {github}Datenschutzerklärung von GitHub{/github} beschrieben. Diese Seite enthält keine Werbe- oder Analyseskripte. Wenn sich unser Umgang mit Daten ändert, aktualisieren wir diese Seite und das oben angegebene Datum."
+  ],
+  "nocthal": [
+    "Offline spielen",
+    "NOCTHAL benötigt kein Konto. Das Spiel sendet keine Daten an den Entwickler oder Dritte. Es gibt keine Werbung, Nutzungsanalyse oder Nachverfolgung.",
+    "Auf dem Gerät",
+    "Fortschritt, Entscheidungen, Statistiken, Favoriten, Einstellungen und Sicherungen bleiben auf dem Gerät. Lokale Fehlerprotokolle werden automatisch erneuert.",
+    "Lokale Dateien dienen dazu, das Spiel fortzusetzen, Spielstände wiederherzustellen und Fehler zu untersuchen.",
+    "Speichern und löschen",
+    "Die Dateien bleiben bis zum Löschen erhalten. Lösche unter Android die App-Daten von NOCTHAL in den Geräteeinstellungen. Beende am PC das Spiel und lösche den Spielstandordner. Der gesamte Fortschritt geht verloren.",
+    "Entwickler und Kontakt",
+    "NOCTHAL wird von ParaElys entwickelt. Bei Fragen zum Datenschutz schreibe an {email}.",
+    "Android · {id}"
   ]
 }

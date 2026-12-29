@@ -19,9 +19,10 @@ const mail = `<a href="mailto:${email}">${email}</a>`;
 const projects = [
   {key:'media', name:'Media', art:'media', date:'2026-11-15', systems:'Android', headings:[0,2,5,7,9,11]},
   {key:'jump-of-records', name:'Jump of Records', art:'jump', date:'2026-12-02', systems:'Android · Windows', policySystems:'Android', id:'com.paraelys.jumpofrecords', headings:[0,2,5,8,11,14,17]},
-  {key:'elderdoom', name:'Elderdoom', art:'elder', date:'2026-12-21', systems:'Android · Windows', id:'com.paraelys.elderdoom', headings:[0,2,4,6,10,13,15]}
+  {key:'elderdoom', name:'Elderdoom', art:'elder', date:'2026-12-21', systems:'Android · Windows', id:'com.paraelys.elderdoom', headings:[0,2,4,6,10,13,15]},
+  {key:'nocthal', name:'NOCTHAL', art:'nocthal', date:'2026-12-29', systems:'Android · Windows', id:'com.paraelys.nocthal', directory:true, headings:[0,2,5,7]}
 ];
-const file = p => p ? p.key+'-privacy.html' : '';
+const file = p => p ? p.key+(p.directory ? '/' : '-privacy.html') : '';
 const labels = Object.fromEntries(codes.map(lang=>[lang,JSON.parse(readFileSync('_src/i18n/'+lang+'.json','utf8'))]));
 const tags = text => (text.match(/\{\/?[a-z]+\}/g)||[]).sort();
 for(const [lang,d] of Object.entries(labels)){
@@ -49,7 +50,8 @@ function paragraph(str, p, lang){
 function build(lang, p) {
   const d = labels[lang];
   const u = Object.fromEntries(Object.entries(d.ui).map(([key,str])=>[key,esc(str)]));
-  const prefix = lang==='en' ? '' : '../';
+  const homeLink = p?.directory ? '../' : './';
+  const prefix = (p?.directory ? '../' : '')+(lang==='en' ? '' : '../');
   const local = file(p);
   const url = origin+dir(lang)+local;
   const title = p ? p.name+' — '+u.policy+' | ParaElys' : 'PE — '+u.policy;
@@ -94,7 +96,7 @@ function build(lang, p) {
     const lines = d[p.key];
     const navLinks = p.headings.map((i,j)=>`<a href="#section-${j+1}"><span>${j+1}</span>${esc(lines[i])}</a>`).join('\n');
     return `<div class="tools">
-      <a class="all" href="./">${icon('back')} ${u.home}</a>
+      <a class="all" href="${homeLink}">${icon('back')} ${u.home}</a>
       <div class="actions interactive">
         <button type="button" data-copy aria-label="${u.copy}" title="${u.copy}">${icon('copy')} <span>${u.copy}</span></button>
         <button type="button" data-print aria-label="${u.print}" title="${u.print}">${icon('print')}</button>
@@ -145,7 +147,7 @@ function build(lang, p) {
 <a href="#main" class="skip">${u.skip}</a>
 <header class="bar">
  <div class="wrap bar-content">
-  <a class="brand" href="./" aria-label="PE — ${u.policy}"><img src="${prefix}favicon.svg" alt="" width="40" height="40">
+  <a class="brand" href="${homeLink}" aria-label="PE — ${u.policy}"><img src="${prefix}favicon.svg" alt="" width="40" height="40">
     <span>PE <b>—</b> ${u.policy}</span></a>
   <div class="controls">
     <a class="contact" href="mailto:${email}" aria-label="${u.contact}">${icon('mail')}<span>${u.contact}</span></a>
@@ -162,7 +164,8 @@ function build(lang, p) {
 </html>
 `;
   assert.ok(!output.includes('undefined')&&!output.includes('{/'));
-  writeFileSync(dir(lang)+(local||'index.html'),output);
+  if(p?.directory) mkdirSync(dir(lang)+local,{recursive:true});
+  writeFileSync(dir(lang)+local+(!p || p.directory ? 'index.html' : ''),output);
 }
 const urls=[];
 for (const lang of codes){

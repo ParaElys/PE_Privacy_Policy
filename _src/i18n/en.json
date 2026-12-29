@@ -11,6 +11,7 @@
     "media": "Offline music and video player",
     "jump": "Arcade game with tilt controls",
     "elder": "Single-player tower defense",
+    "nocthal": "Dark fantasy tower defense",
     "read": "Read policy",
     "updated": "Last updated",
     "toc": "On this page",
@@ -84,5 +85,17 @@
     "Contact links open an external email application. Nothing is submitted automatically. If you send a message, we receive your email address, message and any attachments via Google’s email service. We use them for support and keep them only as long as needed to resolve your request, handle related follow-up and comply with applicable obligations. Please omit passwords and payment details. To request access, correction or deletion, or report a child’s information sent in error, write to {email}. Clearing game data does not delete correspondence or store records.",
     "Website and changes",
     "Opening this policy in your browser is separate from playing. GitHub Pages may log connection details such as your IP address for security as described in {github}GitHub Privacy Statement{/github}. This page contains no advertising or analytics scripts. We will update this page and the date above if our data practices change."
+  ],
+  "nocthal": [
+    "Offline play",
+    "NOCTHAL works without an account. The game sends no data to the developer or third parties. It contains no ads, analytics or tracking.",
+    "On this device",
+    "Progress, choices, statistics, favourites, settings and backups stay on this device. Local error logs rotate automatically.",
+    "Local files let you resume play, recover progress and diagnose errors.",
+    "Retention and deletion",
+    "Files remain until deleted. On Android, clear NOCTHAL’s app data in device settings. On PC, close the game and delete the save folder. This erases all progress.",
+    "Developer and contact",
+    "ParaElys develops NOCTHAL. For privacy questions, write to {email}.",
+    "Android · {id}"
   ]
 }

@@ -11,6 +11,7 @@
     "media": "Reprodutor de música e vídeo offline",
     "jump": "Jogo de arcade com controle por inclinação",
     "elder": "Defesa de torres para um jogador",
+    "nocthal": "Defesa de torre em um mundo de fantasia sombria",
     "read": "Ler política",
     "updated": "Última atualização",
     "toc": "Nesta página",
@@ -84,5 +85,17 @@
     "Os links de contato abrem um aplicativo de e-mail externo. Nada é enviado automaticamente. Se você enviar uma mensagem, receberemos seu endereço de e-mail, a mensagem e os anexos pelo serviço de e-mail do Google. Usamos essas informações para prestar suporte e as mantemos apenas pelo tempo necessário para resolver sua solicitação, acompanhar o caso e cumprir as obrigações aplicáveis. Não inclua senhas nem dados de pagamento. Para solicitar acesso, correção ou exclusão de dados ou comunicar o envio acidental de informações de uma criança, escreva para {email}. Limpar os dados do jogo não apaga as mensagens trocadas nem os registros da loja.",
     "Site e alterações",
     "Abrir esta política no navegador é uma atividade independente do jogo. O GitHub Pages pode registrar dados de conexão, como seu endereço IP, por motivos de segurança, conforme a {github}Declaração de Privacidade do GitHub{/github}. Esta página não contém scripts de publicidade ou análise. Atualizaremos esta página e a data indicada acima se a forma como tratamos os dados mudar."
+  ],
+  "nocthal": [
+    "Jogo offline",
+    "NOCTHAL não exige conta. O jogo não envia dados ao desenvolvedor nem a terceiros. Não há anúncios, análise de uso ou rastreamento.",
+    "No dispositivo",
+    "Progresso, escolhas, estatísticas, favoritos, ajustes e backups ficam no dispositivo. Os registros de erro locais são renovados automaticamente.",
+    "Os arquivos locais permitem continuar a partida, restaurar o progresso e diagnosticar erros.",
+    "Retenção e exclusão",
+    "Os arquivos ficam salvos até a exclusão. No Android, limpe os dados de NOCTHAL nas configurações do aparelho. No PC, feche o jogo e exclua a pasta de salvamentos. Todo o progresso será apagado.",
+    "Desenvolvimento e contato",
+    "A ParaElys desenvolve NOCTHAL. Em caso de dúvidas sobre privacidade, escreva para {email}.",
+    "Android · {id}"
   ]
 }

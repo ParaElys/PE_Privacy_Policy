@@ -11,6 +11,7 @@
     "media": "Reproductor de música y vídeo sin conexión",
     "jump": "Juego arcade con controles por inclinación",
     "elder": "Defensa de torres para un jugador",
+    "nocthal": "Defensa de torres de fantasía oscura",
     "read": "Leer política",
     "updated": "Última actualización",
     "toc": "En esta página",
@@ -84,5 +85,17 @@
     "Los enlaces de contacto abren una aplicación de correo externa. No se envía nada automáticamente. Si nos escribes, recibimos tu dirección de correo electrónico, el mensaje y los archivos adjuntos a través del servicio de correo de Google. Utilizamos estos datos para prestarte asistencia y los conservamos solo durante el tiempo necesario para resolver tu solicitud, hacer el seguimiento correspondiente y cumplir las obligaciones aplicables. No incluyas contraseñas ni datos de pago. Para solicitar acceso, rectificación o eliminación de datos, o para avisarnos de que se han enviado por error datos de un menor, escribe a {email}. Borrar los datos del juego no elimina la correspondencia ni los registros de la tienda.",
     "Sitio web y cambios",
     "Abrir esta política en el navegador es una actividad independiente del juego. GitHub Pages puede registrar datos de conexión como tu dirección IP por motivos de seguridad, tal como se describe en la {github}Declaración de privacidad de GitHub{/github}. Esta página no contiene scripts de publicidad ni de análisis. Si cambia la forma en que tratamos los datos, actualizaremos esta página y la fecha indicada al principio."
+  ],
+  "nocthal": [
+    "Juego sin conexión",
+    "NOCTHAL no requiere cuenta. El juego no envía datos al desarrollador ni a terceros. No contiene anuncios, análisis de uso ni rastreo.",
+    "En el dispositivo",
+    "El progreso, las decisiones, las estadísticas, los favoritos, los ajustes y las copias se guardan en el dispositivo. Los registros de errores locales se renuevan solos.",
+    "Los archivos locales permiten reanudar la partida, recuperar el progreso y diagnosticar errores.",
+    "Conservación y eliminación",
+    "Los archivos se conservan hasta que se borren. En Android, borra los datos de NOCTHAL en los ajustes del dispositivo. En PC, cierra el juego y elimina la carpeta de partidas. Perderás todo el progreso.",
+    "Desarrollo y contacto",
+    "ParaElys desarrolla NOCTHAL. Si tienes dudas sobre la privacidad, escribe a {email}.",
+    "Android · {id}"
   ]
 }
