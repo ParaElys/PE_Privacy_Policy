@@ -100,16 +100,24 @@
     "Android · {id}"
   ],
   "domiternion": [
+    "About this policy",
+    "Domiternion is a single-player game provided by ParaElys for Android (com.paraelys.domiternion) and Windows. This policy describes the data practices of development build 0.0.0. Privacy questions can be sent to paraelys.info@gmail.com.",
     "Offline play",
-    "Domiternion runs offline without an account. The game does not collect personal data for ParaElys or share it with third parties. There is no advertising, analytics service, tracking identifier or automatic crash reporting in the game.",
-    "ParaElys · Android · {id} · Windows",
-    "Local storage",
-    "Game progress, preferences, achievements, statistics and rotating recovery files stay on your device. The game uses them to restore your progress and settings. Local saves are not encrypted. Keep access to the device and exported files private.",
-    "Exports and support",
-    "You can choose where to save a JSON backup or a text report with details such as game version, operating system, display settings, run information and issue type. Creating a report does not send it. Choosing a cloud folder lets that provider handle the file under its own policy. Operating systems and stores manage their own data independently. If you email support, ParaElys receives the address, message and attachments you send, uses them to handle the request and retains them only as needed for that purpose or as required by law. Exclude private information. You can request deletion at {email}.",
-    "Deleting local data",
-    "Progress stays until replaced or deleted. Reset progress in the game to erase the active profile progress and internal backups. Clearing app storage on Android or removing the game’s user data folder on Windows also clears local preferences. Delete exported files, reports and external backups separately. ParaElys cannot retrieve or erase saves on your device remotely.",
-    "Website and changes",
-    "Opening this policy in your browser is separate from playing. GitHub Pages may log connection details such as your IP address for security as described in {github}GitHub Privacy Statement{/github}. This page contains no advertising or analytics scripts. We will update this page and the date above if our data practices change."
+    "You can play without an internet connection or a game account. The game has no advertising, real-money purchases, analytics SDK, tracking identifier, automatic crash reporting or live AI service. It does not automatically upload your progress, play statistics or device information to ParaElys.",
+    "The game processes controls, display and audio settings locally to run. The Android build requests no internet, location, contacts, camera or microphone permission. Opening a browser or email app is a separate action that you choose.",
+    "Local files and backups",
+    "Progress, preferences, achievements, gameplay statistics and recovery copies are stored on your device. Technical engine logs may also be stored locally. Saves and exported backups are not encrypted by the game. Protect access to your device and copies.",
+    "You can export or import a JSON backup through the system file picker. The game accesses the file you select for that action. If you choose a cloud-backed folder or share a backup yourself, that provider handles the file under its own terms and privacy policy.",
+    "Contacting support",
+    "The in-game report form opens your email app with the text you entered and the game version in the subject. It does not send a message automatically and does not automatically attach saves, device details or logs. Review the draft before sending; avoid including passwords, signing keys or other sensitive information.",
+    "If you send an email, ParaElys receives the sender address, message and any attachments you choose to include. This information is used to respond, investigate the reported issue and handle privacy requests. It is not sold or used for advertising. Your email provider and the support mailbox provider process email under their own policies.",
+    "Retention and deletion",
+    "Local data remains until you replace or delete it. Resetting progress in the game removes gameplay progress and internal recovery copies while keeping preferences. Clearing app storage in Android settings, or removing the Domiternion user data folder on Windows, also removes preferences and local logs. Exported backups and any copies held by another app or cloud service must be deleted separately.",
+    "Support correspondence is kept only for as long as needed to resolve and follow up on the request, or to meet applicable legal obligations. Contact paraelys.info@gmail.com to request access, correction or deletion of correspondence you sent. ParaElys cannot remotely retrieve or erase local saves on your device.",
+    "Stores and the policy website",
+    "Google Play, Steam, your operating system and services you open independently process data under their own policies. This version has no game account, Steam Cloud integration or automatic synchronization of saves to ParaElys.",
+    "This policy is hosted on GitHub Pages. Opening the page sends normal connection information to the host; GitHub may process details such as an IP address for security. The site stores your chosen language in your browser. The policy page has no advertising or analytics scripts. See the GitHub Privacy Statement for the host's practices. {github}GitHub{/github} · {google}Google{/google} · {steam}Steam{/steam}.",
+    "Changes and contact",
+    "If the game's data practices change, this policy and its effective date will be updated. The full policy is available in the game and at https://paraelys.github.io/PE_Privacy_Policy/domiternion/. Contact: ParaElys, paraelys.info@gmail.com."
   ]
 }

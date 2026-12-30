@@ -21,7 +21,7 @@ const projects = [
   {key:'jump-of-records', name:'Jump of Records', art:'jump', date:'2026-12-02', systems:'Android · Windows', policySystems:'Android', id:'com.paraelys.jumpofrecords', headings:[0,2,5,8,11,14,17]},
   {key:'elderdoom', name:'Elderdoom', art:'elder', date:'2026-12-21', systems:'Android · Windows', id:'com.paraelys.elderdoom', headings:[0,2,4,6,10,13,15]},
   {key:'nocthal', name:'NOCTHAL', art:'nocthal', date:'2026-12-29', systems:'Android · Windows', id:'com.paraelys.nocthal', directory:true, headings:[0,2,5,7]},
-  {key:'domiternion', name:'Domiternion', art:'domiternion', image:'domiternion.png', date:'2026-12-29', systems:'Android · Windows', id:'com.paraelys.domiternion', directory:true, headings:[0,3,5,7,9]}
+  {key:'domiternion', name:'Domiternion', art:'domiternion', image:'domiternion.png', date:'2026-12-30', systems:'Android · Windows', id:'com.paraelys.domiternion', directory:true, headings:[0,2,5,8,11,14,17]}
 ];
 const file = p => p ? p.key+(p.directory ? '/' : '-privacy.html') : '';
 const labels = Object.fromEntries(codes.map(lang=>[lang,JSON.parse(readFileSync('_src/i18n/'+lang+'.json','utf8'))]));
@@ -168,14 +168,19 @@ function build(lang, p) {
   if(p?.directory) mkdirSync(dir(lang)+local,{recursive:true});
   writeFileSync(dir(lang)+local+(!p || p.directory ? 'index.html' : ''),output);
 }
+const requested = process.argv.find(arg => arg.startsWith('--project='));
+const selectedProject = requested ? requested.slice('--project='.length) : null;
+assert.ok(!selectedProject || projects.some(p => p.key === selectedProject), 'Unknown project');
 const urls=[];
 for (const lang of codes){
   if(dir(lang)) mkdirSync(dir(lang),{recursive:true});
   for(const p of [null,...projects]){
+    if(selectedProject && p?.key !== selectedProject) continue;
     build(lang,p);
     urls.push('  <url><loc>'+origin+dir(lang)+file(p)+'</loc></url>');
   }
 }
-writeFileSync('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.join('\n')+'\n</urlset>\n');
-writeFileSync('robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+origin+'sitemap.xml\n');
+if(!selectedProject) writeFileSync('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.join('\n')+'\n</urlset>\n');
+if(!selectedProject) writeFileSync('robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+origin+'sitemap.xml\n');
 console.log('Built '+urls.length+' pages.');
+

@@ -100,16 +100,24 @@
     "Android · {id}"
   ],
   "domiternion": [
+    "Informazioni su questa informativa",
+    "Domiternion è un gioco per un solo giocatore fornito da ParaElys per Android (com.paraelys.domiternion) e Windows. Questa informativa descrive il trattamento dei dati nella versione 0.0.0. Per domande sulla privacy, scrivi a paraelys.info@gmail.com.",
     "Gioco offline",
-    "Domiternion funziona offline senza account. Il gioco non raccoglie dati personali per ParaElys e non li condivide con terzi. Non contiene pubblicità, servizi di analisi o identificatori di tracciamento e non invia automaticamente segnalazioni di arresti anomali.",
-    "ParaElys · Android · {id} · Windows",
-    "Dati sul dispositivo",
-    "Progressi, impostazioni, obiettivi, statistiche e copie di sicurezza aggiornate a rotazione restano sul dispositivo per ripristinare la partita e le preferenze. I salvataggi locali non sono cifrati. Proteggi l’accesso al dispositivo e ai file esportati.",
-    "Esportazione e assistenza",
-    "Scegli dove salvare una copia in formato JSON o un rapporto testuale con versione del gioco, sistema operativo, impostazioni dello schermo, dati della partita e tipo di problema. La creazione del rapporto non ne comporta l’invio. Se scegli una cartella nel cloud, il fornitore tratta il file secondo le proprie regole. Sistemi operativi e negozi gestiscono i rispettivi dati autonomamente. Se scrivi all’assistenza, ParaElys riceve il tuo indirizzo e-mail, il messaggio e gli allegati per gestire la richiesta. Li conserva solo per il tempo necessario a tale scopo o previsto dalla legge. Evita di includere informazioni private. Puoi richiedere la cancellazione dei dati scrivendo a {email}.",
-    "Eliminazione dei dati locali",
-    "I progressi restano salvati finché non li sostituisci o elimini. Azzerarli nel gioco rimuove i progressi del profilo attivo e le copie interne. Per eliminare anche le impostazioni, cancella i dati dell’app su Android o la cartella dei dati utente del gioco su Windows. Elimina separatamente i file esportati, i rapporti e le copie esterne. ParaElys non può recuperare o cancellare a distanza i salvataggi sul dispositivo.",
-    "Sito e modifiche",
-    "La consultazione di questa informativa nel browser è indipendente dall’uso del gioco. GitHub Pages può registrare dati di connessione, come l’indirizzo IP, per motivi di sicurezza, come indicato nell’{github}informativa sulla privacy di GitHub{/github}. Questa pagina non contiene script pubblicitari o di analisi. Se le nostre modalità di trattamento dei dati cambieranno, aggiorneremo questa pagina e la data riportata sopra."
+    "Puoi giocare senza connessione a Internet e senza un account di gioco. Il gioco non contiene pubblicità, acquisti con denaro reale, SDK di analisi, identificatori di tracciamento, invio automatico di segnalazioni di arresto anomalo o servizi di IA in tempo reale. Non carica automaticamente su ParaElys progressi, statistiche di gioco o informazioni sul dispositivo.",
+    "Il gioco elabora localmente i comandi e le impostazioni dello schermo e dell'audio. La versione Android non richiede autorizzazioni per Internet, posizione, contatti, fotocamera o microfono. L'apertura del browser o dell'app di posta è un'azione separata scelta da te.",
+    "File locali e copie di sicurezza",
+    "Progressi, preferenze, obiettivi, statistiche di gioco e copie di ripristino vengono conservati sul dispositivo. Anche i registri tecnici del motore possono essere salvati localmente. Il gioco non cifra i salvataggi o le copie esportate. Proteggi l'accesso al dispositivo e alle copie.",
+    "Puoi esportare o importare una copia JSON tramite il selettore di file del sistema. Per questa operazione il gioco accede al file che scegli. Se selezioni una cartella sincronizzata con il cloud o condividi una copia, il relativo fornitore tratta il file secondo i propri termini e la propria informativa.",
+    "Contattare l'assistenza",
+    "Il modulo di segnalazione apre l'app di posta con il testo inserito e la versione del gioco nell'oggetto. Non invia automaticamente il messaggio e non allega automaticamente salvataggi, dettagli del dispositivo o registri. Controlla la bozza prima di inviarla; evita password, chiavi di firma o altre informazioni sensibili.",
+    "Se invii un'email, ParaElys riceve l'indirizzo del mittente, il messaggio e gli eventuali allegati che scegli di includere. Queste informazioni servono per rispondere, esaminare il problema e gestire richieste sulla privacy. Non vengono vendute o usate per pubblicità. Il tuo fornitore di posta e quello della casella di assistenza trattano le email secondo le proprie informative.",
+    "Conservazione ed eliminazione",
+    "I dati locali restano finché non li sostituisci o elimini. Il ripristino dei progressi nel gioco elimina i progressi e le copie interne di recupero, mantenendo le preferenze. Cancellando i dati dell'app nelle impostazioni Android o rimuovendo la cartella dei dati utente di Domiternion in Windows elimini anche preferenze e registri locali. Le copie esportate e quelle conservate da altre app o servizi cloud vanno eliminate separatamente.",
+    "La corrispondenza con l'assistenza viene conservata solo per il tempo necessario a risolvere la richiesta, darvi seguito o adempiere agli obblighi di legge applicabili. Scrivi a paraelys.info@gmail.com per richiedere accesso, correzione o eliminazione della corrispondenza inviata. ParaElys non può recuperare o cancellare a distanza i salvataggi locali sul tuo dispositivo.",
+    "Negozi e sito dell'informativa",
+    "Google Play, Steam, il sistema operativo e i servizi che apri separatamente trattano i dati secondo le proprie informative. Questa versione non dispone di un account di gioco, integrazione Steam Cloud o sincronizzazione automatica dei salvataggi con ParaElys.",
+    "Questa informativa è ospitata su GitHub Pages. Aprendo la pagina, il servizio di hosting riceve le normali informazioni di connessione; GitHub può trattare dati come l'indirizzo IP per la sicurezza. Il sito conserva nel browser la lingua scelta. La pagina non contiene pubblicità o script di analisi. Consulta la GitHub Privacy Statement per le pratiche del servizio di hosting. {github}GitHub{/github} · {google}Google{/google} · {steam}Steam{/steam}.",
+    "Modifiche e contatti",
+    "Se il trattamento dei dati del gioco cambia, aggiorneremo questa informativa e la relativa data di efficacia. Il testo completo è disponibile nel gioco e all'indirizzo https://paraelys.github.io/PE_Privacy_Policy/domiternion/. Contatto: ParaElys, paraelys.info@gmail.com."
   ]
 }
