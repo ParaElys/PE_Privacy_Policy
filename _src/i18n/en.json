@@ -107,7 +107,7 @@
     "The game processes controls, display and audio settings locally to run. The Android build requests no internet, location, contacts, camera or microphone permission. Opening a browser or email app is a separate action that you choose.",
     "Local files and backups",
     "Progress, preferences, achievements, gameplay statistics and recovery copies are stored on your device. Technical engine logs may also be stored locally. Saves and exported backups are not encrypted by the game. Protect access to your device and copies.",
-    "You can export or import a JSON backup through the system file picker. The game accesses the file you select for that action. If you choose a cloud-backed folder or share a backup yourself, that provider handles the file under its own terms and privacy policy.",
+    "This version has no save-transfer option in its menus. The game does not send backups to cloud storage. If you independently copy local files or share them through another service, that service handles those copies under its own terms and privacy policy.",
     "Contacting support",
     "The in-game report form opens your email app with the text you entered and the game version in the subject. It does not send a message automatically and does not automatically attach saves, device details or logs. Review the draft before sending; avoid including passwords, signing keys or other sensitive information.",
     "If you send an email, ParaElys receives the sender address, message and any attachments you choose to include. This information is used to respond, investigate the reported issue and handle privacy requests. It is not sold or used for advertising. Your email provider and the support mailbox provider process email under their own policies.",
